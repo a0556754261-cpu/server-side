@@ -30,6 +30,8 @@ namespace SERVER.Controllers
             {
                 return BadRequest();
             }
+            // מזהה ייחודי חדש לכל איש קשר
+            contact.Id = ContactsData.Contacts.Count == 0 ? 1 : ContactsData.Contacts.Max(c => c.Id) + 1;
             ContactsData.Contacts.Add(contact);
             return CreatedAtAction(nameof(GetById), new { id = contact.Id }, contact);
         }

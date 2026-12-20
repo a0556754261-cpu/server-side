@@ -14,8 +14,8 @@ namespace SERVER
             builder.Services.AddCors(options =>
             {
                 options.AddPolicy("ng", policy =>
-                    policy.WithOrigins("http://localhost:4200")
-                          .AllowAnyHeader()
+                    policy.WithOrigins("http://localhost:51999")
+                        .AllowAnyHeader()
                           .AllowAnyMethod());
             });
 
